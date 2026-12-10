@@ -48,7 +48,7 @@ app.post("/cds-services/patient-view", (req, res) => {
 
   if (patientId) {
     cards.push({
-      summary: `Loaded context for patient ${patientId}`,
+      summary: `Hello ${patientId}`,
       indicator: "info",
       detail: patient
         ? `Prefetched patient resource available (id: ${patient.id || patientId}).`
